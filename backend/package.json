@@ -1,0 +1,25 @@
+{
+  "name": "campuslost-backend",
+  "version": "1.0.0",
+  "description": "CampusLost REST API (Express.js + TiDB Cloud Serverless + Cloudinary) ready for Vercel Serverless Functions",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node --watch api/index.js",
+    "hash": "node utils/hashPassword.js",
+    "test:smoke": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "mysql2": "^3.12.0"
+  }
+}
